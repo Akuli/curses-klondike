@@ -1,9 +1,9 @@
 # This workflow automatically creates a pull request that updates Jou to the
-# latest version. It runs once per week.
+# latest version.
 
 on:
   schedule:
-    - cron: '0 5 * * 5'  # About an hour after typical Jou release time
+    - cron: '0 5 1 * *'
   workflow_dispatch:
 
 permissions:
