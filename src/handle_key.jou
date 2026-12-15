@@ -108,7 +108,7 @@ def handle_key(app_state: AppState*, key: int) -> None:
             move_selected_to_foundation(app_state)
         case 'g':
             move_anything_to_foundation(app_state)
-        case '\n':
+        case '\n' | ' ':
             if app_state.move_dest != NULL:
                 end_move(app_state)
             elif app_state.sel_place == &app_state.klon.stock:
