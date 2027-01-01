@@ -1,4 +1,5 @@
 import "stdlib/assert.jou"
+import "stdlib/fs.jou"
 import "stdlib/io.jou"
 import "stdlib/process.jou"
 
